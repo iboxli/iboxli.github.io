@@ -1,0 +1,30 @@
+{
+  "apps": [
+    {
+      "id": "iboxli",
+      "name": "iboxli",
+      "package": "com.iboxli.app",
+      "icons": [
+        "fruehling",
+        "sommer",
+        "herbst",
+        "winter",
+        "silvester"
+      ]
+    },
+    {
+      "id": "undercover",
+      "name": "Undercover",
+      "package": "com.undercover.app",
+      "icons": [
+        "sommer",
+        "winter"
+      ]
+    },
+    {
+      "id": "swipesearch",
+      "name": "Swipe Search",
+      "package": "com.gesturesearch.app"
+    }
+  ]
+}
